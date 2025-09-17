@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Homogenizer" size="1.000000 1.777778" />
+    <ImageTarget name="HaenimUV" size="1.000000 1.777778" />
+    <ImageTarget name="viskometer" size="1.000000 1.777778" />
+    <ImageTarget name="PipetTetes" size="1.000000 1.777778" />
+    <ImageTarget name="BatangPengaduk" size="1.000000 1.777778" />
+    <ImageTarget name="Erlenmeyer" size="1.000000 1.777778" />
+    <ImageTarget name="LabuUkur" size="1.000000 1.777778" />
+    <ImageTarget name="GelasKimia" size="1.000000 1.777778" />
+    <ImageTarget name="GelasUkur" size="1.000000 1.777778" />
+    <ImageTarget name="KacaArloji" size="1.000000 1.777778" />
+    <ImageTarget name="TimbanganNeraca" size="1.000000 1.777778" />
+    <ImageTarget name="TimbanganDigital" size="1.000000 1.777778" />
+    <ImageTarget name="BunsenLabuSpiritus" size="1.000000 1.777778" />
+    <ImageTarget name="MortarStemper" size="1.000000 1.777778" />
+    <ImageTarget name="OvenLab" size="1.000000 1.777778" />
+  </Tracking>
+</QCARConfig>

@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu Utama/Menu Open.unity
+    guid: 0ecb7850c4cda014393ac1c96bc3e5d0
+  - enabled: 1
+    path: Assets/Scenes/Menu Utama/Menu Utama.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Menu Utama/Menu Tentang.unity
+    guid: c33d308e5f6a3cf41918888356743857
+  - enabled: 1
+    path: Assets/Scenes/Menu Utama/Menu Informasi Apk.unity
+    guid: ce93c5e0dd9b98e4abb1c4a06c983e4c
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera1.unity
+    guid: c5c84c833f985164eae8beb3895ef63f
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera2.unity
+    guid: 9c988dcf44379464da32d0cd5c64601f
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera3.unity
+    guid: 711639f9d30c4c4419e2eadba6ebfa2e
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera4.unity
+    guid: 515e58b7fd6fb3d47bda8d70e28271a6
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera5.unity
+    guid: 7c539be679cb2eb4d9c9c70dc57453e3
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera6.unity
+    guid: 96b36e0247c36b84d871eb91b38c9663
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera7.unity
+    guid: 264894a001246784f8154e59d4b4782d
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera8.unity
+    guid: eabd835f82727574e9de7851fe9b5c01
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera9.unity
+    guid: 2e9fb088b14042e4f8aad47a480dfd69
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera10.unity
+    guid: 5775e45dd3bff504381d1919d63659aa
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera11.unity
+    guid: 9fc0f95007ab8664391a5c06722db4a7
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera12.unity
+    guid: d7772c437c3262547b84336944fa1f26
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera13.unity
+    guid: d6f08dc6c9335bd4ca25e06540c71788
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera14.unity
+    guid: e481e29eace74b848aa629f7812a56be
+  - enabled: 1
+    path: Assets/Scenes/Menu Kamera/Menu Kamera15.unity
+    guid: 6b396ee94ad66ba4aa7388ef2573224e
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori1.unity
+    guid: 5594606903fcfc5449e27abe35162369
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori2.unity
+    guid: 2a0b6de715f6b0a46be043ce071fded7
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori3.unity
+    guid: d5d979f802576404f8d4e2d95ddfd630
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori4.unity
+    guid: 174c1b6384a34014d9342a3026e09eb3
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori5.unity
+    guid: bff70c1010069c04ea36cfe2e3476f09
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori6.unity
+    guid: a34a0115c1d27f54c80dadb6e6cdc79b
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori7.unity
+    guid: 6fe2f22bcb2365e46a2c89db8e2e610a
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori8.unity
+    guid: 2f13dc2a5f96ee24b8bd1631edb283c8
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori9.unity
+    guid: 9eefd11f3b8e62a4fbcb8daacdfd846c
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori10.unity
+    guid: 1d9c01efe73b0e448a74b8c64ca09459
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori11.unity
+    guid: f1aca75e233e89f40abe2cc739dc4ba0
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori12.unity
+    guid: 80df8becdd3d6c4438eb892d1304b030
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori13.unity
+    guid: 5fdd147abe9f6ba41a41bd296d0547c3
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori14.unity
+    guid: c5364dd15fc76ca4c8a5483cd9ef7998
+  - enabled: 1
+    path: Assets/Scenes/Menu Teori/Menu Teori15.unity
+    guid: 5c10230b66bead64383e5ce285a37b7e
+  m_configObjects: {}
