@@ -22,3 +22,8 @@
 
 5. **Jalankan Project**
    - Klik project pada Unity Hub untuk membukanya di Unity Editor.
+
+6. **Jika Aspek Rasio Tidak Sesuai**
+   - <img width="1919" height="1022" alt="image" src="https://github.com/user-attachments/assets/e89540df-3f80-422e-ae69-f914d326224d" />
+   - Ubah pada bagian yang tercantum pada gambar
+
